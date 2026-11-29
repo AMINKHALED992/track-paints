@@ -54,3 +54,14 @@ header,.dd,.card{border-color:#E6E3DD}
 .side{background:var(--bg)}
 .qbox{background:linear-gradient(135deg,#2F3E46,#3A4A52)}
 .qbox .fbbtn{background:var(--y)}
+
+
+/* ===== Customer service (WhatsApp 01060123666) ===== */
+.fbbtn.wabtn{background:var(--o);box-shadow:0 6px 16px #4d707433}
+.fbbtn.wabtn:hover{background:#436165}
+.fbbtn.wabtn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.wanum{display:block;margin-top:6px;font-size:13px;color:#A9B4B2;letter-spacing:.6px}
+.wasvc{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:10px;font-size:13px;color:#6B726F}
+.wasvc a{display:inline-flex;align-items:center;gap:4px;padding:4px 12px;border-radius:999px;background:#E8EFEE;color:#3C5A5E;text-decoration:none;font-weight:700;letter-spacing:.6px}
+.wasvc a:hover{background:#DCE7E5}
+.bkn .wafb{display:inline-block;margin-top:8px;color:#3C5A5E;font-weight:700}
