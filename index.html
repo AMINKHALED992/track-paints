@@ -57,7 +57,83 @@ section,.sec{padding:52px 5vw}h2{font-size:30px;font-weight:800;margin-bottom:4p
 .aif{display:flex;gap:8px;padding:10px;border-top:1px solid #eee}.aif input{flex:1;font:inherit;border:2px solid #e3def7;border-radius:99px;padding:8px 14px;min-width:0}.aif button{font:inherit;font-weight:800;background:var(--o);color:#fff;border:0;border-radius:99px;padding:0 18px;cursor:pointer}
 footer{background:var(--n);color:#cfd6e6;padding:36px 5vw;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px;font-size:14px}footer h4{color:#fff;margin-bottom:8px}footer a{display:block;color:#cfd6e6;text-decoration:none;margin-bottom:4px}footer a:hover{color:#fff}footer .lg{color:#fff}
 @media(max-width:860px){nav{display:none;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;padding:10px 5vw;border-bottom:1px solid #eee}nav.open{display:flex}.dd{position:static;display:block;border:0;box-shadow:none;padding:0 12px}.burger{display:block;margin-inline-start:auto}.cta{display:none}.hero{grid-template-columns:1fr;padding:36px 5vw}.layout,.pg{grid-template-columns:1fr}.side{position:static}.two{grid-template-columns:1fr}footer{grid-template-columns:1fr}section,.sec{padding:36px 5vw}.lg small{display:none}.spec{grid-template-columns:1fr}}
-</style></head><body>
+
+/* ===== mobile-first refinement ===== */
+:root{--o:#5B3FE0;--n:#17142E;--bg:#F7F5FD;--gold:#C9A25B}
+body{font-family:"Cairo","Noto Sans Arabic","DejaVu Sans",sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden;font-size:16px;line-height:1.75}
+img{max-width:100%}
+a,button,.chip,.card,.tile{-webkit-tap-highlight-color:transparent}
+.btn,.cta,.burger,.chip,nav a.m,.dd a,.aic button,.aif button{min-height:44px}
+h2{letter-spacing:-.2px}
+.card{border-color:#ece8f8;box-shadow:0 4px 18px #17142e0a}
+.tile{box-shadow:0 10px 26px #17142e1f}
+.top{font-size:12px}
+@media(max-width:860px){
+ header{gap:10px;padding:8px 4vw}
+ .burger{padding:0 16px;display:flex;align-items:center;border:1px solid #e6e1f7;background:#fff}
+ nav{max-height:calc(100vh - 110px);overflow:auto;box-shadow:0 18px 30px #17142e22;padding:8px 4vw 14px}
+ nav a.m{padding:12px 10px;font-size:16px}
+ .dd a{padding:11px 14px;font-size:15px}
+ .cta{display:none}
+}
+@media(max-width:640px){
+ .top{padding:6px 4vw;font-size:11.5px;justify-content:center;text-align:center}
+ .top span:first-child{display:none}
+ .lg{font-size:21px;gap:8px}.lgo.w{width:44px;height:46px}
+ section,.sec{padding:30px 4vw}
+ h2{font-size:23px}.sub{font-size:14.5px;margin-bottom:16px}
+ .hero{padding:28px 4vw 26px;gap:18px}
+ .hero h1{font-size:30px;line-height:1.35}
+ .hero p{font-size:15.5px;margin:12px 0 18px}
+ .hero .btn{display:flex;justify-content:center;width:100%;margin:0 0 10px;padding:13px 20px}
+ .hero .lgo.big{width:min(190px,52vw);margin:0 auto;padding:12px;border-radius:22px}
+ .hero>div:last-child{display:flex;justify-content:center}
+ .stats{gap:0;justify-content:space-between;margin-top:14px;flex-wrap:nowrap;background:#fff9;border-radius:16px;padding:10px 14px}
+ .stats b{font-size:22px}.stats span{font-size:12px}
+ .tiles{grid-template-columns:1fr 1fr;gap:12px}
+ .tile{min-height:132px;padding:14px;border-radius:18px}.tile b{font-size:17px}.tile span{font-size:12px}.tile i{font-size:26px;top:10px;inset-inline-start:14px}.tile em{top:12px;inset-inline-end:12px}
+ .two{grid-template-columns:1fr 1fr;gap:12px}.two .tile{min-height:120px}
+ .crumb{padding:12px 4vw 0;font-size:12.5px}
+ .chead{padding:18px 4vw}.chead h1{font-size:26px}.chead p{font-size:14px}
+ /* filters become a horizontal chip scroller */
+ .layout{padding:14px 4vw 24px;gap:14px}
+ .side{padding:10px;border-radius:16px;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;align-items:center;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .side::-webkit-scrollbar{display:none}
+ .side h4{flex:none;margin:0 6px 0 2px;font-size:12px;color:#8a86a6;white-space:nowrap}
+ .side h4:not(:first-child){margin-inline-start:12px}
+ .chip{flex:none;width:auto;white-space:nowrap;margin:0;padding:8px 14px;border-radius:99px;font-size:13.5px;display:flex;align-items:center}
+ /* product grid: 2 columns */
+ .grid{grid-template-columns:1fr 1fr;gap:10px}
+ .card{padding:8px;border-radius:16px}
+ .card h3{font-size:15px;margin-top:8px;line-height:1.4}
+ .card .d{font-size:12px;line-height:1.5}.card .w{font-size:11px}
+ .ph{height:70px;border-radius:12px}.ph .no{font-size:22px}
+ .ph.hasimg{height:128px}.ph.hasimg img{max-height:114px;max-width:92%}
+ .ph .fin{font-size:10.5px;padding:0 8px;bottom:6px;inset-inline-end:6px}
+ /* product page */
+ .pbanner{padding:20px 4vw;gap:12px;flex-direction:column;align-items:stretch}
+ .pbanner h1{font-size:26px}
+ .pbanner .pimg{height:200px;max-width:100%;width:100%;order:-1}
+ .badge{font-size:12px;padding:3px 12px}
+ .pg{padding:16px 4vw;gap:0}
+ .box{padding:16px;border-radius:18px;margin-bottom:12px}.box h3{font-size:17px}
+ .spec{grid-template-columns:1fr 1fr;gap:8px}.spec div{padding:9px 12px}
+ .steps li{font-size:15px}
+ .qbox{padding:18px;border-radius:18px}.qbox .btn{width:100%;justify-content:center;display:flex}
+ .feat{grid-template-columns:1fr}.f{padding:16px}
+ footer{padding:26px 4vw 90px;font-size:14px;gap:14px}
+ footer a{padding:6px 0}
+ /* chat: compact button, bottom-sheet panel */
+ .aib{bottom:max(12px,env(safe-area-inset-bottom));inset-inline-start:12px;padding:0 16px;min-height:46px;font-size:14.5px}
+ .aip{inset-inline:0;bottom:0;width:100%;height:min(78vh,78dvh);border-radius:22px 22px 0 0}
+ .aih{padding:14px 16px}.aih button{font-size:28px;min-width:44px;min-height:44px}
+ .aim{padding:12px}.m{font-size:15px;max-width:92%}
+ .aic button{font-size:14px;padding:8px 14px}
+ .aif{padding:10px 10px max(10px,env(safe-area-inset-bottom))}
+ .aif input{font-size:16px;padding:11px 16px}.aif button{padding:0 20px}
+}
+@media(max-width:360px){.grid,.tiles{gap:8px}.card h3{font-size:14px}.hero h1{font-size:27px}}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"><meta name="theme-color" content="#17142E"></head><body>
 <div class="top"><span>دهانات مائية صديقة للبيئة · منذ 2019</span><span>للأسعار والطلبات: <a href="https://www.facebook.com/trackpaints1" target="_blank" rel="noopener">facebook.com/trackpaints1</a></span></div>
 <header><a class="lg" href="#/"><i class="lgo" role="img" aria-label="Track Paints"></i><span>Track<small>تراك للدهانات</small></span></a><button class="burger" id="bg">القائمة</button><nav id="nav"></nav><a class="cta" href="#/quote">اطلب عرض سعر</a></header>
 <main id="app"></main>
