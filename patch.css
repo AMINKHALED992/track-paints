@@ -71,3 +71,6 @@ header,.dd,.card{border-color:#E6E3DD}
 .ftbox h5{margin:0;font-size:15px;color:#fff}
 .ftbox .fbbtn{justify-content:center;margin:0}
 .ftbox .wanum{margin:-4px 0 2px;text-align:center}
+
+/* Top bar: remove the Facebook pill entirely */
+.top a.fbl{display:none!important}
