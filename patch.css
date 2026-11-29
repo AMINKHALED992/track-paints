@@ -65,3 +65,9 @@ header,.dd,.card{border-color:#E6E3DD}
 .wasvc a{display:inline-flex;align-items:center;gap:4px;padding:4px 12px;border-radius:999px;background:#E8EFEE;color:#3C5A5E;text-decoration:none;font-weight:700;letter-spacing:.6px}
 .wasvc a:hover{background:#DCE7E5}
 .bkn .wafb{display:inline-block;margin-top:8px;color:#3C5A5E;font-weight:700}
+
+/* Footer: one tidy customer-service box (quote-box style) */
+.ftbox{margin-top:14px;padding:16px;border-radius:18px;background:linear-gradient(135deg,#3A4A52,#2F3E46);box-shadow:0 10px 26px #2f3e4633;display:flex;flex-direction:column;gap:10px}
+.ftbox h5{margin:0;font-size:15px;color:#fff}
+.ftbox .fbbtn{justify-content:center;margin:0}
+.ftbox .wanum{margin:-4px 0 2px;text-align:center}
