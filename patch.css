@@ -74,3 +74,6 @@ header,.dd,.card{border-color:#E6E3DD}
 
 /* Top bar: remove the Facebook pill entirely */
 .top a.fbl{display:none!important}
+
+/* Top bar: remove the whole strip (prices and orders label) */
+.top{display:none!important}
