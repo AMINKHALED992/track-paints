@@ -19,3 +19,38 @@
 .hero.wm>div{position:relative;z-index:1;display:block}
 @media(min-width:861px){.hero.wm:before{background-position:12% center;background-size:auto 92%}}
 @media(max-width:860px){.hero.wm:before{background-position:center 40%;background-size:auto 70%}}
+
+/* ===== Track palette: logo coral-red #E54A2E + charcoal + warm cream ===== */
+:root{--o:#D23F25;--n:#1B1614;--y:#E54A2E;--bg:#FBF4EF;--m:#6a5e57;--gold:#C9A25B}
+.hero{background:linear-gradient(135deg,#FFF4ED,#FBE1D5)}
+.chead,.pbanner{background:linear-gradient(135deg,#1B1614,#C23C24)!important}
+.ph:not(.hasimg){background:linear-gradient(135deg,#2a201c,#C23C24)!important}
+.ph.hasimg .fin{background:#1b1614b0}
+.tile{background-color:#F3E6DC}
+.tile:before{background:linear-gradient(0deg,rgba(251,244,239,.96),rgba(251,244,239,.78) 42%,rgba(251,244,239,.08))}
+.tile{box-shadow:0 10px 26px #1b16141f}
+.btn{box-shadow:0 8px 20px #d23f2540}.btn.g{background:#fff;color:var(--n);border-color:var(--n);box-shadow:none}
+.lgo.big{box-shadow:0 20px 50px #d23f2530}
+.hero p,.about p{color:#4a403b}
+.crumb,.card .w,.spec dt,.empty,.bke,.bkf .clr{color:#7d6f67}
+.sub,.stats span{color:var(--m)}
+.lg small{color:#85776f}
+header,.dd,.card{border-color:#efe5dd}
+.dd{box-shadow:0 20px 40px #1b16141a}
+.card{box-shadow:0 4px 18px #1b16140a}
+.burger{border-color:#eadbd1}
+.packs span,.aic button,.aif input,.addrow select,.bki select{border-color:#eadbd1}
+.aim{background:#fcf8f5}.m.b{border-color:#eadbd1}
+.aib{box-shadow:0 10px 30px #d23f2566}
+.aip{box-shadow:0 20px 60px #1b161440}
+.fbbtn{background:var(--n);box-shadow:0 6px 16px #1b161440}.fbbtn:hover{background:#3a2a24}
+.top a.fbl{background:var(--y)}
+.top,footer,footer a,.top span{color:#e3d9d3}.top a,footer h4,footer .lg{color:#fff}
+.bkf .go{background:var(--o);box-shadow:0 6px 16px #d23f2540}
+.bkn{background:#FBF1EA}.bkn textarea{border-color:#ecd5c8}
+.addrow .addb.on{background:var(--n)}
+.bki .rm{background:#fdeee9;color:#b5321b}
+.bkx{background:var(--bg)}
+.side{background:var(--bg)}
+.qbox{background:linear-gradient(135deg,#1B1614,#3a1f19)}
+.qbox .fbbtn{background:var(--y)}
