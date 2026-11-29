@@ -193,9 +193,9 @@ h2{letter-spacing:-.2px}
 .bkt{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;background:var(--n);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:60;display:none;max-width:90vw}
 .bkt.show{display:block}
 @media(max-width:640px){.bkp{top:auto;inset-inline:0;width:auto;max-height:86vh;border-radius:20px 20px 0 0}}
-</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"><meta name="theme-color" content="#17142E"></head><body>
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"><meta name="theme-color" content="#17142E"><link rel="stylesheet" href="patch.css"></head><body>
 <div class="top"><span>دهانات مائية صديقة للبيئة · منذ 2019</span><span>للأسعار والطلبات: <a class="fbl" href="https://www.facebook.com/trackpaints1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.6H7.4v3.3h2.8V22h3.3z"/></svg>صفحتنا على فيسبوك</a></span></div>
-<header><a class="lg" href="#/"><i class="lgo" role="img" aria-label="Track Paints"></i><span>Track<small>تراك للدهانات</small></span></a><button class="burger" id="bg">القائمة</button><nav id="nav"></nav><button class="bk" id="bk" type="button" aria-label="سلة طلب عرض السعر"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 016 0"/></svg><span class="bt">طلب عرض سعر</span><b id="bkc" data-n="0"></b></button><a class="cta" href="#/quote">اطلب عرض سعر</a></header>
+<header><a class="lg" href="#/"><i class="lgo" role="img" aria-label="Track Paints"></i><span>Track<small>تراك للدهانات</small></span></a><button class="burger" id="bg">القائمة</button><nav id="nav"></nav><button class="bk" id="bk" type="button" aria-label="سلة طلب عرض السعر"><svg data-cart="1" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 002 1.6h8.7a2 2 0 001.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg><span class="bt">طلب عرض سعر</span><b id="bkc" data-n="0"></b></button><a class="cta" href="#/quote">اطلب عرض سعر</a></header>
 <main id="app"></main>
 <footer id="ft"></footer>
 <button class="aib" id="aib">💬 اسأل تراك</button><div class="aip" id="aip" role="dialog" aria-label="مساعد تراك"><div class="aih"><div><b>مساعد تراك</b><small>بيرد من دليل منتجات تراك</small></div><button id="aix" aria-label="إغلاق">×</button></div><div class="aim" id="aim"></div><form class="aif" id="aif"><input id="aiq" placeholder="اسأل عن منتج أو محتاج دهان لإيه" autocomplete="off"><button>إرسال</button></form></div>
@@ -904,4 +904,4 @@ let opened=false;function tog(o){$('#aip').classList.toggle('open',o);$('#aib').
 $('#aib').onclick=()=>tog(true);$('#aix').onclick=()=>tog(false);
 $('#aif').onsubmit=e=>{e.preventDefault();const v=$('#aiq').value.trim();if(!v)return;$('#aiq').value='';ask(v)};
 
-</script></body></html>
+</script><script src="art.js"></script><script src="home-patches.js"></script></body></html>
