@@ -38,23 +38,21 @@ function wireBasket(){
 }
 function wireFooter(){
   const ft=document.getElementById('ft');if(!ft)return;
-  const fb0=ft.querySelector('.ft-fb');
-  const col=fb0?fb0.parentElement:null;
-  if(!col)return;
-  if(!col.querySelector('.wabtn')){
+  const fb0=ft.querySelector('.ft-fb');if(!fb0)return;
+  if(!ft.querySelector('.wabtn')){
     const a=document.createElement('a');a.className='fbbtn wabtn';a.href=waURL('');a.target='_blank';a.rel='noopener';
     a.innerHTML=WICO+'<span>خدمة العملاء على واتساب</span>';
-    if(fb0)fb0.after(a);else col.appendChild(a);
+    fb0.after(a);
     const num=document.createElement('span');num.className='wanum';num.dir='ltr';num.textContent=NUM;
     a.after(num)
   }
-  const fb=col.querySelector('.ft-fb'),wa=col.querySelector('.wabtn');
-  if(fb&&wa&&!col.querySelector('.ftbox')){
+  const wa=ft.querySelector('.wabtn');
+  if(wa&&!ft.querySelector('.ftbox')){
     const box=document.createElement('div');box.className='ftbox';
     box.innerHTML='<h5>خدمة العملاء</h5>';
-    fb.before(box);
-    const num=col.querySelector('.wanum');
-    box.append(wa);if(num)box.append(num);box.append(fb);
+    fb0.before(box);
+    const num=ft.querySelector('.wanum');
+    box.append(wa);if(num)box.append(num);box.append(fb0);
   }
 }
 function wireQuote(){
